@@ -1,25 +1,24 @@
- <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e293b,100:334155&height=180&section=header&text=Ganesh&fontSize=42&fontColor=ffffff&animation=fadeIn&desc=Full-Stack%20Developer&descAlignY=65&descSize=16" />
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e293b,100:334155&height=160&section=header&text=Ganesh&fontSize=40&fontColor=ffffff&desc=Full-Stack%20Developer&descAlignY=65&descSize=15" />
 
   [![GitHub followers](https://img.shields.io/github/followers/Ganesh2401s?label=Follow&style=flat-square&color=24292e)](https://github.com/Ganesh2401s)
   ![Profile Views](https://komarev.com/ghpvc/?username=Ganesh2401s&color=333333&style=flat-square&label=Views)
-
 </div>
 
-## About
+## Professional Summary
 
-I build end-to-end type-safe web applications, with a focus on performance, developer experience, and clean architecture. My current stack centers on TypeScript, Bun, and ElysiaJS on the backend, paired with Next.js on the frontend.
+I am a full-stack developer focused on building reliable, production-ready web applications with strong type safety, clean architecture, and maintainable developer workflows. I primarily work across modern TypeScript ecosystems, with practical experience in both high-performance JavaScript runtimes and traditional backend frameworks.
 
-## Technical Skills
+## Core Technical Expertise
 
-**Frontend**
+### Frontend
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white)
 
-**Backend**
+### Backend & Data
 ![Elysia](https://img.shields.io/badge/Elysia-5A0FC8?style=flat-square&logo=bun&logoColor=white)
 ![Hono](https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white)
 ![Bun](https://img.shields.io/badge/Bun-000000?style=flat-square&logo=bun&logoColor=white)
@@ -28,20 +27,23 @@ I build end-to-end type-safe web applications, with a focus on performance, deve
 ![Neon](https://img.shields.io/badge/Neon-00E5BE?style=flat-square&logo=neon&logoColor=black)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 
-**Tooling & Libraries**
-![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)
+### Authentication, Validation & DX
 ![Better Auth](https://img.shields.io/badge/Better--Auth-7C3AED?style=flat-square&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)
 ![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
 ![React Hook Form](https://img.shields.io/badge/React_Hook_Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white)
 
-## Featured Project
+## Recent Project Focus
 
-### [elysia-anon-chat](https://github.com/Ganesh2401s/elysia-anon-chat)
-An anonymous messaging application built for privacy and performance.
+- **projectX / projectk**: Full-stack TypeScript application work with authentication, form workflows, and modern UI patterns.
+- **elysia-anon-chat**: Anonymous messaging platform using Next.js, Elysia, Bun, Drizzle, and Neon with type-safe API design.
+- **django-neon-postgres / django-postgres**: Backend and database experimentation using Django and PostgreSQL.
 
-- **Stack:** Next.js 16 (App Router), ElysiaJS, Bun, Drizzle ORM, Neon DB
-- **Real-time messaging** via WebSockets with end-to-end type safety enforced through Zod
-- **Authentication** handled by Better Auth for secure session management
+## Engineering Priorities
+
+- Build scalable and maintainable systems rather than one-off implementations.
+- Keep strict type safety from database layer to frontend interfaces.
+- Favor performance-conscious design, clear abstractions, and practical developer experience.
 
 ## GitHub Activity
 
@@ -56,7 +58,7 @@ An anonymous messaging application built for privacy and performance.
 
 ## Connect
 
-Open to discussing full-stack architecture, TypeScript tooling, or potential collaborations. Feel free to reach out via GitHub.
+I am open to collaborating on full-stack product development, backend architecture, and TypeScript-first systems. You can reach me through GitHub discussions or repository issues.
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1e293b,100:334155&height=3&section=footer" width="100%"/>
