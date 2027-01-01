@@ -8,19 +8,17 @@ I build reliable web applications with clean architecture and maintainable devel
 
 | Area | Tools |
 | --- | --- |
-| **Frontend** | Next.js, React, TypeScript, Tailwind CSS, shadcn/ui |
-| **Backend** | Bun, Elysia, Hono, Django |
-| **Data** | PostgreSQL, Neon, Drizzle ORM |
+| **Frontend** | Next.js, React, TypeScript, Tailwind CSS, shadcn/ui, SCSS, Motion |
+| **Backend** | Bun, Elysia, Hono, Express, Django |
+| **Data** | SQL, PostgreSQL, MongoDB, Neon, Drizzle ORM |
 | **Auth & Validation** | Better Auth, Zod |
 | **State & Forms** | TanStack Query, React Hook Form |
 
-## Recent Work
+## Featured Project
 
 | Project | Description | Stack |
 | --- | --- | --- |
-| **elysia-anon-chat** | Anonymous messaging platform with type-safe API design | Next.js, Elysia, Bun, Drizzle, Neon |
-| **projectX / projectk** | Full-stack app work: authentication, form workflows, modern UI patterns | TypeScript |
-| **django-neon-postgres / django-postgres** | Backend and database experiments | Django, PostgreSQL |
+| [**MediXcare**](https://medixcare-pro.vercel.app) | Healthcare platform with video consultations, appointment booking, digital prescriptions, AI report summaries and payments | Next.js 16, Express, Drizzle, Neon PostgreSQL, Better Auth, Razorpay, Cloudinary, Gemini, Scalar |
 
 ## How I Work
 
