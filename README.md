@@ -13,12 +13,24 @@ I build reliable web applications with clean architecture and maintainable devel
 | **Data** | SQL, PostgreSQL, MongoDB, Neon, Drizzle ORM |
 | **Auth & Validation** | Better Auth, Zod |
 | **State & Forms** | TanStack Query, React Hook Form |
+| **API Tooling** | OpenAPI (Swagger, Scalar), Postman |
+| **Integrations** | Razorpay, Cloudinary, Google Gemini |
+| **Deployment & Version Control** | Vercel, Git, GitHub |
 
 ## Featured Project
 
 | Project | Description | Stack |
 | --- | --- | --- |
 | [**MediXcare**](https://medixcare-pro.vercel.app) | Healthcare platform with video consultations, appointment booking, digital prescriptions, AI report summaries and payments | Next.js 16, Express, Drizzle, Neon PostgreSQL, Better Auth, Razorpay, Cloudinary, Gemini, Scalar |
+
+[![MediXcare home page](medixcare.png)](https://medixcare-pro.vercel.app)
+
+**MediXcare highlights**
+
+- Online video consultations and appointment scheduling
+- Digital prescriptions and AI-assisted report summaries
+- Doctor verification by admins before consulting is enabled
+- [API reference](https://medixcare-pro.vercel.app/api/auth/reference) built with Scalar
 
 ## How I Work
 
