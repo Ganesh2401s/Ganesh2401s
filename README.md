@@ -34,7 +34,7 @@ Hi, I'm Ganesh. I build full-stack applications with Next.js and type-safe backe
 - Online video consultations and appointment scheduling
 - Digital prescriptions and AI-assisted report summaries
 - Doctor verification by admins before consulting is enabled
-- [API reference](https://medixcare-pro.vercel.app/api/auth/reference) built with Scalar
+- [API reference](https://medixcare-pro.vercel.app/api/docs) built with Scalar
 
 ## How I Work
 
