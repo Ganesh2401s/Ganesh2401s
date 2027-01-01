@@ -45,6 +45,6 @@ Hi, I'm Ganesh. I build full-stack applications with Next.js and type-safe backe
 
 ## Connect
 
-Open to collaborating on full-stack products, backend architecture, and TypeScript-first systems. Reach me at [ganeshsingh240100@gmail.com](mailto:ganeshsingh240100@gmail.com).
+Open to collaborating on full-stack products, backend architecture, and TypeScript-first systems. Reach me by [email](mailto:ganeshsingh240100@gmail.com).
 
 [![GitHub followers](https://img.shields.io/github/followers/Ganesh2401s?label=Follow&style=flat-square&color=24292e)](https://github.com/Ganesh2401s)
