@@ -12,12 +12,13 @@ Hi, I'm Ganesh. I build full-stack applications with Next.js and type-safe backe
 | **Frontend** | Next.js, React, Tailwind CSS, shadcn/ui, SCSS, Motion |
 | **Design** | Figma |
 | **Backend** | Bun, Elysia, Hono, Express, Django |
-| **Data** | PostgreSQL, MongoDB, Neon, Drizzle ORM |
+| **Data** | PostgreSQL, MongoDB, Drizzle ORM |
 | **Data Analysis** | NumPy, pandas, Matplotlib, Seaborn, Jupyter Notebook |
 | **Auth & Validation** | Better Auth, Zod |
 | **State & Forms** | Zustand, TanStack Query, React Hook Form |
 | **API Tooling** | OpenAPI (Swagger, Scalar), Postman |
-| **Integrations** | Razorpay, Cloudinary, Google Gemini |
+| **AI** | Google Gemini API, LLM integration |
+| **Integrations** | Razorpay, Dodo Payments, Cloudinary |
 | **Deployment** | Vercel, Netlify, Streamlit, Render, Railway, Cloudflare |
 | **Version Control** | Git, GitHub |
 
