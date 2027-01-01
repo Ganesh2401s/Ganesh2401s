@@ -21,7 +21,7 @@ I build reliable web applications with clean architecture and maintainable devel
 
 | Project | Description | Stack |
 | --- | --- | --- |
-| [**MediXcare**](https://medixcare-pro.vercel.app) | Healthcare platform with video consultations, appointment booking, digital prescriptions, AI report summaries and payments | Next.js 16, Express, Drizzle, Neon PostgreSQL, Better Auth, Razorpay, Cloudinary, Gemini, Scalar |
+| [**MediXcare**](https://medixcare-pro.vercel.app) | Healthcare platform with video consultations, appointment booking, digital prescriptions, AI report summaries and payments | Next.js 16, Honojs, Drizzle ORM, Neon PostgreSQL, Better Auth, Razorpay, Cloudinary, Gemini, Scalar |
 
 **MediXcare highlights**
 
